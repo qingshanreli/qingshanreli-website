@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="联系新疆青山热力有限公司 - 联系方式、地址地图">
+    <meta name="keywords" content="新疆青山热力,联系方式,公司地址,乌鲁木齐热力">
+    <title>联系我们 - 新疆青山热力有限公司</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 头部导航 -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">青</div>
+                <div class="logo-text">
+                    <span class="logo-name">新疆青山热力</span>
+                    <span class="logo-slogan">绿色能源 温暖生活</span>
+                </div>
+            </a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html">首页</a></li>
+                    <li class="nav-item"><a href="about.html">关于我们</a></li>
+                    <li class="nav-item"><a href="services.html">业务服务</a></li>
+                    <li class="nav-item"><a href="news.html">新闻动态</a></li>
+                    <li class="nav-item"><a href="contact.html" class="active">联系我们</a></li>
+                </ul>
+                <div class="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 页面头部 -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">联系我们</h1>
+            <p class="page-subtitle">期待与您的合作</p>
+        </div>
+    </section>
+
+    <!-- 联系方式 -->
+    <section class="section contact-info">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div>
+                        <div class="contact-label">公司地址</div>
+                        <div class="contact-value">新疆乌鲁木齐高新区（新市区）乌鲁木齐江苏东路499号201-3室</div>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📞</div>
+                    <div>
+                        <div class="contact-label">联系电话</div>
+                        <div class="contact-value">13899335657</div>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">✉️</div>
+                    <div>
+                        <div class="contact-label">电子邮箱</div>
+                        <div class="contact-value">qingshanreli@gmail.com</div>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">🕐</div>
+                    <div>
+                        <div class="contact-label">公司网址</div>
+                        <div class="contact-value">www.qingshanreli.com</div>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">🕐</div>
+                    <div>
+                        <div class="contact-label">工作时间</div>
+                        <div class="contact-value">周一至周五 9:00-18:00</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 在线留言 -->
+    <section class="contact-form-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">在线留言</h2>
+                <p class="section-desc">请填写以下信息，我们会尽快与您联系</p>
+            </div>
+            <form class="contact-form">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                    <div class="form-group">
+                        <label class="form-label" for="name">您的姓名 <span style="color: red;">*</span></label>
+                        <input type="text" id="name" name="name" class="form-input" placeholder="请输入您的姓名" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="phone">联系电话 <span style="color: red;">*</span></label>
+                        <input type="tel" id="phone" name="phone" class="form-input" placeholder="请输入您的联系电话" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="email">电子邮箱</label>
+                    <input type="email" id="email" name="email" class="form-input" placeholder="请输入您的邮箱地址">
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="company">公司名称</label>
+                    <input type="text" id="company" name="company" class="form-input" placeholder="请输入您的公司名称">
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="subject">咨询主题</label>
+                    <select id="subject" name="subject" class="form-input">
+                        <option value="">请选择咨询主题</option>
+                        <option value="heating">热力生产与供应</option>
+                        <option value="new-energy">新能源技术研发</option>
+                        <option value="storage">储能技术服务</option>
+                        <option value="emc">合同能源管理</option>
+                        <option value="energy-saving">节能管理服务</option>
+                        <option value="engineering">工程管理服务</option>
+                        <option value="other">其他咨询</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="message">留言内容 <span style="color: red;">*</span></label>
+                    <textarea id="message" name="message" class="form-textarea" placeholder="请输入您的留言内容，我们会尽快回复您" required></textarea>
+                </div>
+                <button type="submit" class="form-btn">提交留言</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 地图区域 -->
+    <section class="section contact-map">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">公司位置</h2>
+                <p class="section-desc">欢迎莅临公司洽谈合作</p>
+            </div>
+            <div class="map-placeholder">
+                <div class="map-placeholder-icon">🗺️</div>
+                <h3 style="font-size: 20px; margin-bottom: 8px;">地图位置</h3>
+                <p>新疆乌鲁木齐高新区（新市区）乌鲁木齐江苏东路499号201-3室</p>
+                <p style="margin-top: 8px; font-size: 14px; color: var(--text-light);">注：此处可嵌入百度地图或高德地图的API</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 常见问题 -->
+    <section class="section" style="background: var(--bg-light);">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">常见问题</h2>
+                <p class="section-desc">您可能想了解的问题</p>
+            </div>
+            <div class="features-grid" style="max-width: 1000px; margin: 0 auto;">
+                <div class="feature-card" style="text-align: left;">
+                    <div class="feature-icon" style="margin: 0 0 16px 0;">❓</div>
+                    <h3 class="feature-title" style="font-size: 16px;">供暖价格如何计算？</h3>
+                    <p class="feature-desc">供暖价格按照乌鲁木齐市物价部门制定的统一标准执行，具体以实际用量和单价计算。</p>
+                </div>
+                <div class="feature-card" style="text-align: left;">
+                    <div class="feature-icon" style="margin: 0 0 16px 0;">❓</div>
+                    <h3 class="feature-title" style="font-size: 16px;">如何申请供热开户？</h3>
+                    <p class="feature-desc">请携带房产证明、身份证等材料到公司营业厅办理，或致电咨询具体办理流程。</p>
+                </div>
+                <div class="feature-card" style="text-align: left;">
+                    <div class="feature-icon" style="margin: 0 0 16px 0;">❓</div>
+                    <h3 class="feature-title" style="font-size: 16px;">如何申请合同能源管理服务？</h3>
+                    <p class="feature-desc">请描述您的用能情况和节能需求，我们将安排专业人员上门评估并制定方案。</p>
+                </div>
+                <div class="feature-card" style="text-align: left;">
+                    <div class="feature-icon" style="margin: 0 0 16px 0;">❓</div>
+                    <h3 class="feature-title" style="font-size: 16px;">暖气不热怎么办？</h3>
+                    <p class="feature-desc">请先检查室内阀门是否打开，如仍有问题请拨打服务热线联系我们。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h4>新疆青山热力有限公司</h4>
+                    <p>新疆青山热力有限公司是一家专业从事热力生产和供应、新能源技术研发的高新技术企业。公司秉承"绿色能源、温暖生活"的理念，致力于为客户提供优质的能源解决方案。</p>
+                </div>
+                <div class="footer-links">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="about.html">关于我们</a></li>
+                        <li><a href="services.html">业务服务</a></li>
+                        <li><a href="news.html">新闻动态</a></li>
+                        <li><a href="contact.html">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>业务范围</h4>
+                    <ul>
+                        <li><a href="services.html">热力生产与供应</a></li>
+                        <li><a href="services.html">新能源技术研发</a></li>
+                        <li><a href="services.html">储能技术服务</a></li>
+                        <li><a href="services.html">合同能源管理</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>联系方式</h4>
+                    <ul>
+                        <li>📍 新疆乌鲁木齐高新区</li>
+                        <li>📞 联系电话</li>
+                        <li>✉️ 邮箱地址</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 新疆青山热力有限公司 版权所有 | 技术支持：火山引擎</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
