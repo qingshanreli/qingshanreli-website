@@ -176,6 +176,11 @@ function initContactForm() {
             showFormMessage('请填写必填项', 'error');
             return;
         }
+
+        if (data.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) {
+            showFormMessage('请输入有效的邮箱地址', 'error');
+            return;
+        }
         
         // 模拟提交
         const submitBtn = form.querySelector('.form-btn');
